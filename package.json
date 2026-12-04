@@ -1,0 +1,34 @@
+{
+  "name": "timers",
+  "author": "Brian Hogan",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Timers",
+    "uuid": "be3c8279-4585-47e6-ab13-d5baed567e25",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "location"
+    ],
+    "messageKeys": [
+      "WeatherTemp",
+      "WeatherHi",
+      "WeatherLo",
+      "WeatherIcon"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}

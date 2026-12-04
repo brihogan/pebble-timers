@@ -1,0 +1,7 @@
+build/
+node_modules/
+__pycache__/
+*.pyc
+.lock-waf*
+.DS_Store
+last-settings.json
